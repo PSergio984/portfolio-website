@@ -16,48 +16,49 @@ Honors: Consistent Dean's Lister (1.03 Running GWA)
 
 ## PROFESSIONAL EXPERIENCE
 
+**Mashup Garage** | Remote  
+_Software Engineering Intern_ | Oct 2026 - Nov 2026
+
+- Engineered out-of-order Stripe webhook provenance and Checkout session deduplication across React and Node.js/AWS DynamoDB services, adding `409` duplicate-charge guards and 7-day grace-period transitions verified via Stripe test clocks.
+- Migrated database and object storage onto Supabase (PostgreSQL/S3) and eliminated rate-limit race conditions using transaction-level PostgreSQL advisory locks (`pg_advisory_xact_lock`), sliding-window throttling, and rollback transactions.
+- Executed a production-readiness audit and shipped **43+ merged PRs (160+ commits)** across 3 TypeScript platforms, building Docker CI smoke-check pipelines, compliance deduplication logic, and DynamoDB Local + Playwright E2E test suites.
+
 **Nexvision Innovations Inc.** | Marikina, Philippines (Hybrid)  
 _Full Stack Engineer (Lead Intern)_ | Jul 2026 - Sep 2026
 
-- Architected **DOLE-compliant payroll & timekeeping engines** across 4 enterprise HRIS platforms, automating complex overtime, holiday, and night differential calculations.
-- Built modular TypeScript/Next.js HRIS payroll engines automating statutory deductions (SSS, PhilHealth, Pag-IBIG) and 13th-month proration across **500+ employee records** with immutable audit logs.
-- Secured multi-tenant HRIS data layers across branch offices using **PostgreSQL/Supabase Row-Level Security (RLS)**, cutting monthly DOLE audit prep from **3 days to under 5 minutes** via high-throughput export pipelines.
-- Led sprint execution across **180+ Jira/GitHub issues** as Intern Team Lead, and accelerated CI/CD test runs by **40% (~12m to ~7m)** with an offline mock testing daemon in GitHub Actions and Jenkins.
+- Engineered DOLE statutory compliance and 13th-month proration engines across 4 enterprise apps and **500+ employee records** using interval-partitioned TypeScript/Next.js calculations (10 PM - 6 AM night differential + overtime multipliers) with immutable audit logs.
+- Hardened multi-tenant PostgreSQL/Supabase layers against cross-branch leaks via row-level security (RLS), and cut monthly audit prep from **3 days to under 5 minutes** via streaming multi-sheet Excel export engines.
+- Led sprint execution across **180+ Jira/GitHub issues** as Intern Team Lead, cutting CI/CD runtimes by **40% (~12m to ~7m)** with an offline mock testing daemon in GitHub Actions and Jenkins.
 
 **FlyRank AI** | Remote  
 _Full-Stack AI Engineer Intern_ | Jul 2026 - Sep 2026
 
-- Architected and deployed an autonomous FastAPI AI sidecar microservice, increasing retrieval accuracy from **81.8% to 86.4% Top-1** on ground-truth benchmarks by engineering hybrid BM25 + dense vector search with Reciprocal Rank Fusion (RRF k=60) and deterministic blend reranking.
-- Eliminated out-of-domain hallucinations to achieve a **100% negative query pass rate** and **90% LLM-as-judge relevance score** by designing a bounded 3-step agentic query loop with function calling and tool use, cosine similarity gating (<0.50 threshold), and inline citation grounding.
-- Reduced time-to-first-token (TTFT) by **~65%** and established real-time operational observability by implementing asynchronous Server-Sent Events (SSE) token streaming APIs, Prometheus /metrics latency histograms, and Grafana telemetry dashboards.
-- Delivered full-stack streaming chat interfaces validated across **78 pytest integration tests** and a **27-case golden-set evaluation suite**, eliminating regression failures across synthetic edge cases.
+- Architected FastAPI AI microservices combining hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (`<0.50`) and inline citations.
+- Cut time-to-first-token (TTFT) by **~65%** via asynchronous SSE token streaming APIs, instrumented with Prometheus `/metrics` latency histograms and real-time Grafana telemetry dashboards.
+- Validated retrieval groundedness and regression stability across **78 pytest integration tests** and a **27-case golden-set evaluation suite**, achieving a **90% LLM-as-judge relevance score**.
 
 ---
 
-## FEATURED AI PROJECTS
+## PROJECTS
 
 **PLV eLib - Academic Library AI Sidecar** | _FastAPI, Laravel, PostgreSQL, SQLite FTS5, Prometheus, Grafana_
 
-- Architected decoupled dual-engine topology pairing a Laravel 11 monolith with an external FastAPI AI sidecar, lifting Top-1 retrieval accuracy from **81.8% to 86.4%** via SQLite FTS5 (BM25) and dense vectors fused with RRF (k=60).
-- Constructed bounded agentic retrieval loop with function calling and tool use, deterministic refusals on out-of-domain queries, and automated LLM-as-judge verification, achieving a **100% negative query pass rate**.
-- Deployed Prometheus metrics and a 6-chart Dockerized Grafana dashboard to track production inference latency histograms and live query feedback streams.
+- Built a decoupled dual-engine topology pairing a Laravel 11 monolith with a FastAPI AI sidecar, lifting Top-1 retrieval accuracy from **81.8% to 86.4%** via SQLite FTS5 (BM25) and dense vectors fused with RRF (k=60).
+- Implemented deterministic out-of-domain refusals (**100% negative query pass rate**) with structured citation grounding and a 6-chart Dockerized Grafana dashboard monitoring inference latency histograms.
 
 **AGOS - AI-Guided Overflow Surveillance** | _FastAPI, React, YOLOv8, Groq, Docker, Raspberry Pi_
 
-- Fine-tuned custom YOLOv8 object detection model on **5,000 CVAT-annotated** drainage images, automating real-time floating debris and waterway blockage classification.
-- Engineered real-time Groq LPU telemetry synthesis service streaming structured flood risk assessments via SSE, integrating multi-model failover that guaranteed zero-downtime analytics across live sensor logs.
-- Slashed cloud GPU compute overhead by **92%** by architecting a decoupled batch inference engine that evaluated camera streams on an optimized 3-minute inference cadence.
-- Formulated multi-modal hazard scoring engine fusing visual blockage, ultrasonic depth, and weather APIs to trigger 3-tier physical LEDs and queued emergency push/SMS alerts with a 30-minute deduplication cooldown.
+- Fine-tuned a custom YOLOv8 model on **5,000 CVAT-annotated** drainage images for real-time debris and blockage classification, slashing cloud GPU overhead by **92%** via a decoupled 3-minute batch inference cadence.
+- Engineered a Groq LPU telemetry synthesis service streaming flood risk assessments via SSE with multi-model failover, fusing vision, ultrasonic depth, and weather APIs into 3-tier LEDs and 30-minute deduplicated SMS/push alerts.
 
 ---
 
-## TECHNICAL SKILLS
+## SKILLS
 
-- **AI & Machine Learning:** Function Calling & Tool Use, RAG Pipelines, LangChain / LangGraph, Vector Search (pgvector, Pinecone, ChromaDB, SQLite FTS5 (BM25), Hybrid RRF), Embeddings, YOLOv8, Groq, OpenCV, LLM-as-Judge Evaluation, Prompt Engineering, SSE Streaming, Prometheus & Grafana Observability
-- **Languages:** Python, TypeScript, JavaScript, SQL, PHP, C# / .NET, Java
-- **Frameworks & Full-Stack:** FastAPI, Next.js, NestJS, React 19, Node.js, Laravel 11/12, Tailwind CSS v4, Livewire 3
-- **Databases & Cloud:** PostgreSQL, Supabase, Prisma ORM, Drizzle ORM, Redis, Docker, AWS, Google Cloud (GCP), GitHub Actions, Jenkins
-- **Cybersecurity & Tools:** Burp Suite, Wireshark, Kali Linux, Role-Based Access Control (RBAC), Row-Level Security (RLS)
+- **Languages:** TypeScript, Python, SQL, JavaScript, PHP, Java, C#
+- **AI & Machine Learning:** RAG Architecture, Hybrid Retrieval (BM25, pgvector, RRF), Agentic Workflows, Structured Outputs, LLM Evaluation (LLM-as-Judge), YOLOv8, OpenCV, SSE Streaming
+- **Web & Frameworks:** React 19, Next.js, FastAPI, Node.js, NestJS, Laravel, Tailwind CSS
+- **Data, Cloud & DevOps:** PostgreSQL, Supabase, DynamoDB, SQLite FTS5, Redis, Drizzle ORM, Stripe, Docker, AWS, GCP, GitHub Actions, Jenkins, Playwright, Prometheus, Grafana
 
 ---
 
@@ -67,5 +68,3 @@ _Full-Stack AI Engineer Intern_ | Jul 2026 - Sep 2026
 - **Learn RAG (Retrieval-Augmented Generation)** | Boot.dev | 2026
 - **Global Cyber Skills Benchmark (Project Nightfall)** - Ranked 63/589 Global Teams | HackTheBox | May 2026
 - **Google Cybersecurity Professional Certificate** | Google | Jan 2026
-- **Mastering REST APIs with FastAPI** | Packt / Coursera | May 2026
-- **ITLympics 2026 - Silver Medal** | Capture the Flag | Pamantasan ng Lungsod ng Valenzuela | Mar 2026
