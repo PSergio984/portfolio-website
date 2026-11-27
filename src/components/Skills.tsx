@@ -44,13 +44,13 @@ import {
   SiTrello,
   SiJira,
   SiOpencv,
-  SiLangchain,
   SiPrisma,
   SiDrizzle,
   SiNestjs,
   SiNodedotjs,
   SiGooglecloud,
   SiAnthropic,
+  SiStripe,
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa';
 import { FaAws } from 'react-icons/fa6';
@@ -89,21 +89,21 @@ const skillGroups: SkillGroup[] = [
     icon: <Cpu className="w-4 h-4 text-purple-600 dark:text-purple-400" />,
     skills: [
       {
-        name: 'Function Calling & Tool Use',
-        icon: Code2,
-        color: 'text-emerald-600 dark:text-emerald-400',
+        name: 'RAG Architecture',
+        icon: Cpu,
+        color: 'text-purple-600 dark:text-purple-400',
       },
       { name: 'Hybrid RRF Search', icon: Database, color: 'text-cyan-600 dark:text-cyan-400' },
       { name: 'FastAPI AI Sidecars', icon: SiFastapi, color: 'text-teal-600 dark:text-teal-400' },
       {
-        name: 'LangChain / LangGraph',
-        icon: SiLangchain,
+        name: 'Agentic Workflows',
+        icon: Code2,
         color: 'text-emerald-600 dark:text-emerald-400',
       },
       {
-        name: 'Pinecone & ChromaDB',
-        icon: Database,
-        color: 'text-emerald-600 dark:text-emerald-400',
+        name: 'Structured Outputs',
+        icon: Code2,
+        color: 'text-indigo-600 dark:text-indigo-400',
       },
       {
         name: 'pgvector Embeddings',
@@ -122,7 +122,6 @@ const skillGroups: SkillGroup[] = [
         icon: SiAnthropic,
         color: 'text-amber-700 dark:text-amber-400',
       },
-      { name: 'DSPy & Agent Frameworks', icon: Cpu, color: 'text-indigo-600 dark:text-indigo-400' },
     ],
   },
   {
@@ -154,6 +153,8 @@ const skillGroups: SkillGroup[] = [
       { name: 'Node.js', icon: SiNodedotjs, color: 'text-emerald-600 dark:text-emerald-400' },
       { name: 'PostgreSQL', icon: SiPostgresql, color: 'text-indigo-600 dark:text-indigo-400' },
       { name: 'Supabase', icon: SiSupabase, color: 'text-emerald-600 dark:text-emerald-400' },
+      { name: 'DynamoDB', icon: Database, color: 'text-blue-600 dark:text-blue-400' },
+      { name: 'Stripe', icon: SiStripe, color: 'text-indigo-600 dark:text-indigo-400' },
       {
         name: 'Prisma ORM',
         icon: SiPrisma,
@@ -204,6 +205,7 @@ const skillGroups: SkillGroup[] = [
       { name: 'Git', icon: SiGit, color: 'text-orange-600 dark:text-orange-500' },
       { name: 'GitHub', icon: SiGithub, color: 'text-slate-900 dark:text-white' },
       { name: 'Postman', icon: SiPostman, color: 'text-orange-600 dark:text-orange-400' },
+      { name: 'Playwright', icon: ShieldCheck, color: 'text-emerald-600 dark:text-emerald-400' },
       { name: 'Swagger / OpenAPI', icon: SiSwagger, color: 'text-emerald-600 dark:text-green-400' },
       { name: 'Sentry', icon: SiSentry, color: 'text-purple-600 dark:text-purple-400' },
       { name: 'Vite', icon: SiVite, color: 'text-purple-600 dark:text-purple-400' },

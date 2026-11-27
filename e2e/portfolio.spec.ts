@@ -41,17 +41,15 @@ test.describe('Portfolio site', () => {
 
     const cards = section.locator('article');
     await expect(cards).toHaveCount(3);
-    await expect(cards.nth(0)).toContainText('Nexvision Innovations Inc.');
-    await expect(cards.nth(1)).toContainText('FlyRank AI');
-    await expect(cards.nth(2)).toContainText('Mashup Garage');
+    await expect(cards.nth(0)).toContainText('Mashup Garage');
+    await expect(cards.nth(1)).toContainText('Nexvision Innovations Inc.');
+    await expect(cards.nth(2)).toContainText('FlyRank AI');
 
-    await expect(cards.nth(0)).toContainText('Software Development Dept.');
+    await expect(cards.nth(1)).toContainText('Software Development Dept.');
 
-    await expect(
-      cards.nth(0).getByText('Skills & Competencies Developed'),
-    ).toBeVisible();
-    await expect(cards.nth(0).getByText('Technical Leadership', { exact: true })).toBeVisible();
-    await expect(cards.nth(0).getByText('CI/CD Engineering', { exact: true })).toBeVisible();
+    await expect(cards.nth(1).getByText('Skills & Competencies Developed')).toBeVisible();
+    await expect(cards.nth(1).getByText('Technical Leadership', { exact: true })).toBeVisible();
+    await expect(cards.nth(1).getByText('CI/CD Engineering', { exact: true })).toBeVisible();
   });
 
   test('Sample Works cards render and redacted screenshot loads', async ({ page }) => {
@@ -63,9 +61,7 @@ test.describe('Portfolio site', () => {
     await page.goto('/');
     const section = page.locator('section#experience');
 
-    await expect(
-      section.getByRole('heading', { name: 'Sample Works on OJT' }),
-    ).toBeVisible();
+    await expect(section.getByRole('heading', { name: 'Sample Works on OJT' })).toBeVisible();
     await expect(section.getByText('Statutory Payroll & Timekeeping Engines')).toBeVisible();
     await expect(section.getByText('Multi-Tenant Data Security')).toBeVisible();
     await expect(section.getByText('CI/CD Mock Testing Daemon')).toBeVisible();
