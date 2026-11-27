@@ -27,6 +27,38 @@ interface ExperienceEntry {
 
 const experienceData: ExperienceEntry[] = [
   {
+    company: 'Mashup Garage',
+    role: 'Software Engineering Intern',
+    timestamp: '[OCT – NOV 2026]',
+    location: 'Remote',
+    department: 'Software Engineering',
+    skillsDeveloped: [
+      'Stripe Webhook Provenance',
+      'PostgreSQL Advisory Locks',
+      'AWS DynamoDB',
+      'Playwright E2E',
+      'Docker CI Pipelines',
+      'Production Audits',
+    ],
+    summary:
+      'Completed software engineering internship across three full-stack TypeScript production platforms — shipping 43+ merged PRs (160+ commits) spanning idempotent Stripe billing recovery, PostgreSQL concurrency controls, storage migrations, and automated E2E QA.',
+    tags: [
+      'TypeScript',
+      'React',
+      'Node.js',
+      'AWS DynamoDB',
+      'Stripe',
+      'Supabase',
+      'Docker',
+      'Playwright',
+    ],
+    bullets: [
+      'Engineered out-of-order Stripe webhook provenance and Checkout session deduplication across React and Node.js/AWS DynamoDB services, adding 409 duplicate-charge guards and 7-day grace-period transitions verified via Stripe test clocks.',
+      'Migrated database and object storage onto Supabase (PostgreSQL/S3) and eliminated rate-limit race conditions using transaction-level PostgreSQL advisory locks (pg_advisory_xact_lock), sliding-window throttling, and rollback transactions.',
+      'Executed a production-readiness audit and shipped 43+ merged PRs (160+ commits) across 3 TypeScript platforms, building Docker CI smoke-check pipelines, compliance deduplication logic, and DynamoDB Local + Playwright E2E test suites.',
+    ],
+  },
+  {
     company: 'Nexvision Innovations Inc.',
     role: 'Full Stack Engineer (Lead Intern)',
     timestamp: '[JUL – SEPT 2026]',
@@ -76,7 +108,7 @@ const experienceData: ExperienceEntry[] = [
       'Observability',
     ],
     summary:
-      'Completed Backend AI Engineering and AI Fluency internship programs with verified distinction (Sept 2026); engineered decoupled AI microservices, autonomous RAG pipelines, and hybrid neural retrieval architectures with end-to-end telemetry and LLM-as-judge evaluation.',
+      'Completed Backend AI Engineering and AI Fluency internship programs with verified distinction (Sept 2026); engineered decoupled AI microservices, hybrid retrieval architectures, bounded agentic workflows, and SSE telemetry with LLM-as-judge evaluation.',
     tags: [
       'FastAPI',
       'Python',
@@ -88,9 +120,9 @@ const experienceData: ExperienceEntry[] = [
     ],
     bullets: [
       'Graduated from the Backend AI Engineering and AI Fluency Internship Programs (Certificate IDs: FR-D11-28D6B-6AC8A, FR-D11-8C634-C586C, Sept 2026) with verified distinction.',
-      'Architected and deployed an autonomous FastAPI AI sidecar microservice, increasing retrieval accuracy from 81.8% to 86.4% Top-1 on ground-truth benchmarks by engineering hybrid BM25 + dense vector search with Reciprocal Rank Fusion (RRF k=60) and deterministic blend reranking.',
-      'Eliminated out-of-domain hallucinations to achieve a 100% negative query pass rate and 90% LLM-as-judge relevance score by designing a bounded 3-step agentic query loop with cosine similarity gating (<0.50 threshold) and inline numbered citations.',
+      'Architected FastAPI AI microservices combining hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (<0.50) and inline citations.',
       'Reduced time-to-first-token (TTFT) by ~65% and established real-time observability across production deployments by implementing asynchronous Server-Sent Events (SSE) streaming APIs, Prometheus /metrics latency histograms, and Grafana telemetry dashboards.',
+      'Validated retrieval groundedness and regression stability across 78 pytest integration tests and a 27-case golden-set evaluation suite, achieving a 90% LLM-as-judge relevance score.',
     ],
     proofs: [
       {
@@ -109,35 +141,6 @@ const experienceData: ExperienceEntry[] = [
         timestamp: '[JUL – SEPT 2026]',
         imageUrl: '/assets/cohorts/flyrank-ai-fluency.webp',
       },
-    ],
-  },
-  {
-    company: 'Mashup Garage',
-    role: 'Software Engineering Intern',
-    timestamp: '[OCT 2026 – PRESENT]',
-    location: 'Remote',
-    department: 'Software Engineering',
-    skillsDeveloped: [
-      'Production-Readiness Auditing',
-      'Infrastructure Migration',
-      'Backlog Triage',
-      'Code Review',
-      'Agile Delivery',
-    ],
-    summary:
-      'Current internship — production-readiness work on a full-stack project-management platform: infrastructure migrations, codebase audit findings carded to the backlog, and full implement → PR → review delivery loops.',
-    tags: [
-      'TypeScript',
-      'Supabase',
-      'PostgreSQL',
-      'Object Storage',
-      'Code Review',
-      'Agile Delivery',
-    ],
-    bullets: [
-      'Provisioned the platform locally on day one — migrated the database, object storage, and local email tooling onto the team’s Supabase-based stack.',
-      'Ran a production-readiness audit across the codebase and carded ~20 triaged findings to the team backlog, reconciling each with reviewers before implementation.',
-      'Delivered a multi-branch implementation loop across audit tickets with PR review cycles, moving fixes from backlog to code review under team conventions.',
     ],
   },
 ];
@@ -169,7 +172,7 @@ const sampleWorks: SampleWork[] = [
 const reflections = [
   "Twelve weeks at Nexvision closed the gap between school code and production code. I arrived having only read about sprint rituals, NDAs, and code review — and left having lived them daily: shipping features on a real enterprise codebase, treating confidential information as a discipline, and learning that 'correct' in payroll means correct to the centavo because real pay depends on it.",
   "My proudest contribution wasn't a single feature — it was earning Intern Team Lead and learning to multiply the team's output instead of just my own: delegating across 180+ tracked issues, reviewing TypeScript for type safety, and building the CI mock daemon that gave everyone ~40% faster test runs. The statutory payroll engines and RLS data layers I built mattered, but the team-lead scope taught me more about engineering than any ticket did.",
-  "If I did it again, I'd start handover documentation from week one — writing the turnover document in September taught me how much context lives only in your head until you write it down. I'm carrying that discipline into my current internship at Mashup Garage, where production-readiness audits and knowledge transfer are already part of my day-to-day.",
+  "If I did it again, I'd start handover documentation from week one — writing the turnover document in September taught me how much context lives only in your head until you write it down. I carried that discipline into my Mashup Garage internship, where production-readiness audits, operating runbooks, and knowledge transfer were core daily deliverables.",
 ];
 
 export function Experience() {
@@ -189,7 +192,7 @@ export function Experience() {
         </div>
 
         <div className="space-y-6">
-          {experienceData.map((exp, i) => (
+          {experienceData.map((exp) => (
             <Fragment key={exp.company}>
               <article className="p-6 sm:p-7 rounded-2xl bg-[var(--card-bg)] hover:bg-[var(--card-hover)] border border-[var(--border)] hover:border-[var(--accent-border)] transition-all duration-200 shadow-[var(--shadow-card)] space-y-4">
                 {/* Header */}
@@ -325,7 +328,7 @@ export function Experience() {
               </article>
 
               {/* Sample Works on OJT — directly under the Nexvision entry they document */}
-              {i === 0 && (
+              {exp.company === 'Nexvision Innovations Inc.' && (
                 <div>
                   <div className="mb-5">
                     <div className="text-xs font-mono text-[var(--accent-text)] uppercase tracking-wider font-semibold mb-1 px-2.5 py-0.5 rounded-md bg-[var(--accent-bg)] border border-[var(--accent-border)] w-fit">
