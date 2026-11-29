@@ -219,8 +219,13 @@ describe('SEO & GEO Verification Suite', () => {
       expect(llms).toContain('## Optional');
       expect(llms).toContain('llms-full.txt');
 
-      // Edge case: no unresolved placeholder strings
+      // Edge case: no unresolved placeholder strings or deprecated/hype terms
       expect(llms).not.toMatch(/TODO|FIXME|YOUR_NAME|undefined|NaN/);
+      expect(llms).not.toMatch(
+        /Function Calling & Tool Use|Prompt Engineering|LangChain|Pinecone|ChromaDB|Oct 2026 – Present/i,
+      );
+      expect(llms).toContain('Mashup Garage');
+      expect(llms).toContain('Oct 2026 – Nov 2026');
     });
 
     it('public/llms-full.txt exists, contains detailed case studies, and has no placeholders', () => {
@@ -234,12 +239,17 @@ describe('SEO & GEO Verification Suite', () => {
       expect(llmsFull).toContain('## 2. Flagship Engineering Case Studies');
       expect(llmsFull).toContain('## 3. Work Experience & Leadership');
       expect(llmsFull).toContain('## 4. Digital Eric Conversational Agent Specification');
+      expect(llmsFull).toContain('Mashup Garage');
+      expect(llmsFull).toContain('[OCT – NOV 2026]');
       expect(llmsFull).toContain('FlyRank AI');
       expect(llmsFull).toContain('Nexvision Innovations Inc.');
       expect(llmsFull).toContain('Valenzuela City');
 
-      // Edge case: no unresolved placeholder strings
+      // Edge case: no unresolved placeholder strings or deprecated/hype terms
       expect(llmsFull).not.toMatch(/TODO|FIXME|YOUR_NAME|undefined|NaN/);
+      expect(llmsFull).not.toMatch(
+        /Function Calling & Tool Use|Prompt Engineering|LangChain|Pinecone|ChromaDB|OCT 2026 – PRESENT/i,
+      );
     });
 
     it('verifies referenced static assets exist in public folder', () => {

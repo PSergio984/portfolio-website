@@ -85,6 +85,11 @@ The focal point of Eric's work is **AI Engineering**: designing, deploying, eval
 
 ## 3. Work Experience & Leadership
 
+### Mashup Garage — Software Engineering Intern [OCT – NOV 2026]
+- Engineered out-of-order Stripe webhook provenance and Checkout session deduplication across React and Node.js/AWS DynamoDB services, adding `409` duplicate-charge guards and 7-day grace-period transitions verified via Stripe test clocks.
+- Migrated database and object storage onto Supabase (PostgreSQL/S3) and eliminated invite rate-limit race conditions using transaction-level PostgreSQL advisory locks (`pg_advisory_xact_lock`), dual-scoped sliding-window throttling, and rollback transactions.
+- Executed a production-readiness audit and shipped 43+ merged PRs (160+ commits) across 3 full-stack TypeScript platforms, building Docker CI smoke-check pipelines, compliance deduplication logic, and DynamoDB Local + Playwright E2E test suites.
+
 ### Nexvision Innovations Inc. — Full Stack Engineer (Lead Intern) [JUL – SEPT 2026]
 - Accomplished DOLE-compliant payroll & timekeeping engines across 4 enterprise HRIS platforms, as measured by 100% statutory compliance, by automating complex overtime, holiday, and 10 PM – 6 AM night differential calculations.
 - Accomplished automation of statutory payroll deductions and 13th-month proration across 500+ employee records, by developing modular TypeScript/Next.js HRIS computation engines for SSS/WISP, PhilHealth, and Pag-IBIG regular/MP2 brackets with immutable audit logging.
@@ -95,14 +100,9 @@ The focal point of Eric's work is **AI Engineering**: designing, deploying, eval
 
 ### FlyRank AI — Full-Stack AI Engineer Intern [JUL – SEPT 2026]
 - Accomplished graduation with verified distinction from the Backend AI Engineering and AI Fluency Internship Programs (Certificate IDs: FR-D11-28D6B-6AC8A, FR-D11-8C634-C586C, Sept 2026).
-- Accomplished autonomous FastAPI AI sidecar microservice deployment, as measured by increasing retrieval accuracy from 81.8% to 86.4% Top-1 on ground-truth benchmarks, by engineering hybrid BM25 + dense vector search with Reciprocal Rank Fusion (RRF k=60) and deterministic blend reranking.
-- Accomplished elimination of out-of-domain hallucinations, as measured by a 100% negative query pass rate and 90% LLM-as-judge relevance score, by designing a bounded 3-step agentic query loop with cosine similarity gating (<0.50 threshold) and inline numbered citations.
+- Architected FastAPI AI microservices combining hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (<0.50) and inline numbered citations.
 - Accomplished ~65% reduction in time-to-first-token (TTFT) and real-time observability across production deployments, by implementing asynchronous Server-Sent Events (SSE) streaming APIs, Prometheus /metrics latency histograms, and Grafana telemetry dashboards.
-
-### Mashup Garage — Software Engineering Intern [OCT 2026 – PRESENT]
-- Accomplished day-one environment provisioning for a full-stack project-management platform, by migrating the database, object storage, and local email tooling onto the team's Supabase-based stack.
-- Accomplished a production-readiness audit across the codebase, as measured by ~20 triaged findings carded to the team backlog, by reconciling each finding with reviewers before implementation.
-- Accomplished delivery of a multi-branch implementation loop across audit tickets, by driving fixes from backlog to code review under the team's PR review conventions.
+- Validated retrieval groundedness and regression stability across 78 pytest integration tests and a 27-case golden-set evaluation suite, achieving a 90% LLM-as-judge relevance score.
 ---
 
 ## 4. Digital Eric Conversational Agent Specification
@@ -119,10 +119,8 @@ Digital Eric is a first-person AI agent integrated into Eric's portfolio (`src/c
 
 ## 5. Summary of Technical Competencies
 
-- **AI & ML**: Function Calling & Tool Use, RAG Pipelines, Hybrid Search (FTS5 BM25 + Vector Embeddings), Reciprocal Rank Fusion (RRF), Reranking Models, pgvector, SQLite FTS5 (BM25), Vector Indexing, Prompt Engineering, Agentic Workflows, LLM-as-Judge Evals, YOLOv8, OpenCV, Gemini API, Groq.
-- **Languages**: TypeScript, JavaScript, Python, PHP, SQL, HTML5, CSS3/Tailwind.
-- **Backend & APIs**: FastAPI, Pydantic, SQLAlchemy, Pytest, Laravel 11/12, Node.js, RESTful APIs, SSE (Server-Sent Events), WebSockets.
-- **Frontend**: React 19, TypeScript, Next.js, Vite, Tailwind CSS v4, Component Systems, Responsive Design, State Management.
-- **Databases & Caching**: PostgreSQL, Supabase, SQLite, Redis.
-- **Security & DevOps**: RBAC, Row-Level Security, PII Redaction, Docker, Prometheus, Grafana, Linux, Git/GitHub Actions, Vercel.
-- **Credentials**: TESDA Visual Graphics Design NC III, Boot.dev Backend Graduate, HackTheBox CTF participant.
+- **AI & ML**: RAG Architecture, Hybrid Retrieval (FTS5 BM25 + Dense Vectors, pgvector), Reciprocal Rank Fusion (RRF), Reranking Models, Agentic Workflows, Structured Outputs, LLM Evaluation (LLM-as-Judge), YOLOv8, OpenCV, SSE Streaming.
+- **Languages**: TypeScript, Python, SQL, JavaScript, PHP, Java, C#.
+- **Web & Frameworks**: React 19, Next.js, FastAPI, Node.js, NestJS, Laravel 11/12, Tailwind CSS v4, Playwright E2E.
+- **Data, Cloud & DevOps**: PostgreSQL, Supabase, AWS DynamoDB, SQLite FTS5, Redis, Drizzle ORM, Stripe, Docker, AWS, GCP, Prometheus, Grafana, GitHub Actions, Jenkins, Vercel.
+- **Credentials**: TESDA Visual Graphics Design NC III, Boot.dev Graduate, HackTheBox CTF participant.
