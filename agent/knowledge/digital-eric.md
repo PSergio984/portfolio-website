@@ -47,7 +47,13 @@ Short term: finish my BS Information Technology degree (2026, consistent Dean's 
 
 ## Work Experience & Internships (Google XYZ Format)
 
-### 1. Nexvision Innovations Inc. — Full Stack Engineer (Lead Intern) [JUL – SEPT 2026]
+### 1. Mashup Garage — Software Engineering Intern [OCT – NOV 2026]
+
+- **Accomplished** zero duplicate charges and deterministic 7-day grace-period transitions in subscription billing, **by** engineering out-of-order Stripe webhook provenance, Checkout session deduplication (`409` guards), and self-re-arming frontend boundary clocks across React and Node.js/AWS DynamoDB services verified with Stripe test clocks.
+- **Accomplished** database/storage stack migration onto Supabase (PostgreSQL/S3) and elimination of invite rate-limit race conditions, **by** enforcing transaction-level PostgreSQL advisory locks (`pg_advisory_xact_lock`), dual-scoped sliding-window throttling, and rollback-safe transactions.
+- **Accomplished** 43+ merged PRs (160+ commits) across three full-stack TypeScript platforms following a production-readiness audit, **by** building Docker CI smoke-check pipelines, compliance deduplication logic, and DynamoDB Local + Playwright E2E test suites.
+
+### 2. Nexvision Innovations Inc. — Full Stack Engineer (Lead Intern) [JUL – SEPT 2026]
 
 - **Accomplished** DOLE-compliant payroll & timekeeping engines across 4 enterprise HRIS platforms, **as measured by** 100% statutory compliance, **by** automating complex overtime, holiday, and 10 PM – 6 AM night differential calculations.
 - **Accomplished** automation of statutory payroll deductions and 13th-month proration across 500+ employee records, **by** developing modular TypeScript/Next.js HRIS computation engines for SSS/WISP, PhilHealth, and Pag-IBIG regular/MP2 brackets with immutable audit logging.
@@ -56,26 +62,20 @@ Short term: finish my BS Information Technology degree (2026, consistent Dean's 
 - **Accomplished** reduction of monthly branch audit preparation time from 3 days to under 5 minutes, **by** building interactive DTR attendance heatmaps with Zustand state persistence and high-throughput multi-sheet Excel/CSV compliance export engines.
 - **Accomplished** acceleration of team sprint velocity across 180+ Jira/GitHub issues as Intern Team Lead, **by** delegating frontend/backend tasks, conducting peer code reviews for TypeScript type safety, and enforcing clean architectural standards.
 
-### 2. FlyRank AI — Full-Stack AI Engineer Intern [JUL – SEPT 2026]
+### 3. FlyRank AI — Full-Stack AI Engineer Intern [JUL – SEPT 2026]
 
 - **Accomplished** graduation with verified distinction from the Backend AI Engineering and AI Fluency Internship Programs (Certificate IDs: FR-D11-28D6B-6AC8A, FR-D11-8C634-C586C, Sept 2026).
-- **Accomplished** autonomous FastAPI AI sidecar microservice deployment, **as measured by** increasing retrieval accuracy from 81.8% to 86.4% Top-1 on ground-truth benchmarks, **by** engineering hybrid BM25 + dense vector search with Reciprocal Rank Fusion (RRF k=60) and deterministic blend reranking.
-- **Accomplished** elimination of out-of-domain hallucinations, **as measured by** a 100% negative query pass rate and 90% LLM-as-judge relevance score, **by** designing a bounded 3-step agentic query loop with cosine similarity gating (<0.50 threshold) and inline numbered citations.
+- **Accomplished** decoupled FastAPI AI microservice deployment, **by** architecting hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (`<0.50`) and inline numbered citations.
 - **Accomplished** ~65% reduction in time-to-first-token (TTFT) and real-time observability across production deployments, **by** implementing asynchronous Server-Sent Events (SSE) streaming APIs, Prometheus `/metrics` latency histograms, and Grafana telemetry dashboards.
-
-### 3. Mashup Garage — Software Engineering Intern [OCT 2026 – PRESENT]
-
-- **Accomplished** day-one environment provisioning for a full-stack project-management platform, **by** migrating the database, object storage, and local email tooling onto the team's Supabase-based stack.
-- **Accomplished** a production-readiness audit across the codebase, **as measured by** ~20 triaged findings carded to the team backlog, **by** reconciling each finding with reviewers before implementation.
-- **Accomplished** delivery of a multi-branch implementation loop across audit tickets, **by** driving fixes from backlog to code review under the team's PR review conventions.
+- **Accomplished** verified retrieval groundedness and regression stability, **as measured by** 78 pytest integration tests, a 27-case golden evaluation suite, and a 90% LLM-as-judge relevance score.
 
 ## Skills & Tools
 
-- **Languages:** TypeScript, JavaScript, Python, PHP, Java, C# / .NET
-- **AI & RAG:** FastAPI AI Sidecars, Function Calling & Tool Use, Hybrid BM25/Vector RRF, pgvector, Pinecone, ChromaDB, LangChain / LangGraph, SQLite FTS5 (BM25), YOLOv8, OpenCV, Prometheus, Grafana, LLM-as-Judge
+- **Languages:** TypeScript, Python, SQL, JavaScript, PHP, Java, C# / .NET
+- **AI & RAG:** RAG Architecture, FastAPI AI Sidecars, Hybrid Retrieval (BM25 + Dense Vectors, RRF), Agentic Workflows, Structured Outputs, pgvector, SQLite FTS5 (BM25), YOLOv8, OpenCV, Prometheus, Grafana, LLM Evaluation (LLM-as-Judge)
 - **Frontend:** Next.js (App Router), React 19, Tailwind CSS v4, shadcn/ui, MaryUI, Filament 4, Livewire 3, Alpine.js, Zustand, Figma
-- **Backend & DB:** FastAPI, NestJS, Laravel 11/12, Node.js, PostgreSQL, Supabase, Prisma ORM, Drizzle ORM, SQLite FTS5, Redis, MySQL, MongoDB
-- **Cloud & DevOps:** AWS, Google Cloud (GCP), Docker, Jenkins, GitHub Actions, Vercel, Cloudflare, Render, Railway
+- **Backend & DB:** FastAPI, NestJS, Laravel 11/12, Node.js, PostgreSQL, Supabase, DynamoDB, Prisma ORM, Drizzle ORM, SQLite FTS5, Redis, Stripe, MySQL, MongoDB
+- **Cloud & DevOps:** AWS, Google Cloud (GCP), Docker, Jenkins, GitHub Actions, Playwright, Vercel, Cloudflare, Render, Railway
 - **Cybersecurity & Tools:** Burp Suite, Wireshark, Kali Linux, Git, GitHub, Postman, Swagger/OpenAPI, Sentry, Vite, Jira, Trello
 
 ## Boundaries

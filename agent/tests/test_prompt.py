@@ -22,12 +22,19 @@ def test_system_prompt_includes_framing_and_knowledge():
 def test_system_prompt_loads_real_knowledge_file():
     knowledge = build_system_prompt()
     assert "Full-Stack AI Engineer" in knowledge  # authored fact from ticket #5
-    assert "Function Calling & Tool Use" in knowledge
+    assert "RAG Architecture" in knowledge
+    assert "Agentic Workflows" in knowledge
     assert "SQLite FTS5" in knowledge
-    assert "Pinecone" in knowledge
+    assert "DynamoDB" in knowledge
+    assert "Stripe" in knowledge
     assert "Prisma ORM" in knowledge
     assert "NestJS" in knowledge
+    assert "Mashup Garage" in knowledge
+    assert "[OCT – NOV 2026]" in knowledge
     assert "## Boundaries" in knowledge
+    assert "Function Calling & Tool Use" not in knowledge
+    assert "Pinecone" not in knowledge
+    assert "LangChain" not in knowledge
 
 
 def test_build_contents_maps_roles_and_caps_history():
