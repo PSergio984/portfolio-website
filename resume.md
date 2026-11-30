@@ -35,7 +35,7 @@ _Full-Stack AI Engineer Intern_ | Jul 2026 - Sep 2026
 
 - Architected FastAPI AI microservices combining hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (`<0.50`) and inline citations.
 - Cut time-to-first-token (TTFT) by **~65%** via asynchronous SSE token streaming APIs, instrumented with Prometheus `/metrics` latency histograms and real-time Grafana telemetry dashboards.
-- Validated retrieval groundedness and regression stability across **78 pytest integration tests** and a **27-case golden-set evaluation suite**, achieving a **90% LLM-as-judge relevance score**.
+- Delivered full-stack streaming chat interfaces backed by automated LLM-as-judge evaluation harnesses and synthetic regression test suites for out-of-domain refusal stability.
 
 ---
 
@@ -44,7 +44,7 @@ _Full-Stack AI Engineer Intern_ | Jul 2026 - Sep 2026
 **PLV eLib - Academic Library AI Sidecar** | _FastAPI, Laravel, PostgreSQL, SQLite FTS5, Prometheus, Grafana_
 
 - Built a decoupled dual-engine topology pairing a Laravel 11 monolith with a FastAPI AI sidecar, lifting Top-1 retrieval accuracy from **81.8% to 86.4%** via SQLite FTS5 (BM25) and dense vectors fused with RRF (k=60).
-- Implemented deterministic out-of-domain refusals (**100% negative query pass rate**) with structured citation grounding and a 6-chart Dockerized Grafana dashboard monitoring inference latency histograms.
+- Implemented deterministic out-of-domain refusals (**100% negative query pass rate**, **90% LLM-as-judge relevance**) verified across **78 pytest + 27 golden-set** benchmarks alongside a 6-chart Dockerized Grafana telemetry dashboard.
 
 **AGOS - AI-Guided Overflow Surveillance** | _FastAPI, React, YOLOv8, Groq, Docker, Raspberry Pi_
 

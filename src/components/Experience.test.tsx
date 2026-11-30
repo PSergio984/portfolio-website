@@ -56,7 +56,7 @@ describe('Experience', () => {
   it('renders verified Mashup Garage, Nexvision, and FlyRank accomplishments without metric duplication', () => {
     expect(screen.getByText(/out-of-order Stripe webhook provenance/i)).toBeInTheDocument();
     expect(screen.getByText(/pg_advisory_xact_lock/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/43\+ merged PRs/i).length).toBeGreaterThanOrEqual(1);
+    expect(screen.getByText(/43\+ merged PRs/i)).toBeInTheDocument();
 
     expect(
       screen.getByText(/Architected DOLE-compliant payroll & timekeeping engines/i),
@@ -67,8 +67,9 @@ describe('Experience', () => {
     expect(screen.getByText(/night differential calculations/i)).toBeInTheDocument();
 
     expect(screen.getByText(/FastAPI AI microservices combining hybrid BM25/i)).toBeInTheDocument();
-    expect(screen.getByText(/90% LLM-as-judge relevance score/i)).toBeInTheDocument();
+    expect(screen.getByText(/~65%/i)).toBeInTheDocument();
     expect(screen.queryByText(/81\.8% to 86\.4% Top-1/i)).not.toBeInTheDocument();
+    expect(screen.queryByText(/78 pytest integration tests/i)).not.toBeInTheDocument();
   });
 
   it('renders verified program proofs with proof buttons and modal preview', () => {
