@@ -102,7 +102,7 @@ The focal point of Eric's work is **AI Engineering**: designing, deploying, eval
 - Accomplished graduation with verified distinction from the Backend AI Engineering and AI Fluency Internship Programs (Certificate IDs: FR-D11-28D6B-6AC8A, FR-D11-8C634-C586C, Sept 2026).
 - Architected FastAPI AI microservices combining hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (<0.50) and inline numbered citations.
 - Accomplished ~65% reduction in time-to-first-token (TTFT) and real-time observability across production deployments, by implementing asynchronous Server-Sent Events (SSE) streaming APIs, Prometheus /metrics latency histograms, and Grafana telemetry dashboards.
-- Validated retrieval groundedness and regression stability across 78 pytest integration tests and a 27-case golden-set evaluation suite, achieving a 90% LLM-as-judge relevance score.
+- Delivered full-stack streaming chat interfaces backed by automated LLM-as-judge evaluation harnesses and synthetic regression test suites for out-of-domain refusal stability.
 ---
 
 ## 4. Digital Eric Conversational Agent Specification

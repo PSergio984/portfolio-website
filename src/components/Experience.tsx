@@ -22,6 +22,7 @@ interface ExperienceEntry {
   summary: string;
   bullets: string[];
   tags: string[];
+  showOjtArtifacts?: boolean;
   proofs?: ExperienceProof[];
 }
 
@@ -41,7 +42,7 @@ const experienceData: ExperienceEntry[] = [
       'Production Audits',
     ],
     summary:
-      'Completed software engineering internship across three full-stack TypeScript production platforms — shipping 43+ merged PRs (160+ commits) spanning idempotent Stripe billing recovery, PostgreSQL concurrency controls, storage migrations, and automated E2E QA.',
+      'Completed software engineering internship across three full-stack TypeScript production platforms — spanning idempotent Stripe billing recovery, PostgreSQL concurrency controls, storage migrations, and automated E2E QA.',
     tags: [
       'TypeScript',
       'React',
@@ -64,6 +65,7 @@ const experienceData: ExperienceEntry[] = [
     timestamp: '[JUL – SEPT 2026]',
     location: 'Marikina (Hybrid)',
     department: 'Software Development',
+    showOjtArtifacts: true,
     skillsDeveloped: [
       'Technical Leadership',
       'Sprint Execution',
@@ -122,7 +124,7 @@ const experienceData: ExperienceEntry[] = [
       'Graduated from the Backend AI Engineering and AI Fluency Internship Programs (Certificate IDs: FR-D11-28D6B-6AC8A, FR-D11-8C634-C586C, Sept 2026) with verified distinction.',
       'Architected FastAPI AI microservices combining hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (<0.50) and inline citations.',
       'Reduced time-to-first-token (TTFT) by ~65% and established real-time observability across production deployments by implementing asynchronous Server-Sent Events (SSE) streaming APIs, Prometheus /metrics latency histograms, and Grafana telemetry dashboards.',
-      'Validated retrieval groundedness and regression stability across 78 pytest integration tests and a 27-case golden-set evaluation suite, achieving a 90% LLM-as-judge relevance score.',
+      'Delivered full-stack streaming chat interfaces backed by automated LLM-as-judge evaluation harnesses and synthetic regression test suites for out-of-domain refusal stability.',
     ],
     proofs: [
       {
@@ -328,7 +330,7 @@ export function Experience() {
               </article>
 
               {/* Sample Works on OJT — directly under the Nexvision entry they document */}
-              {exp.company === 'Nexvision Innovations Inc.' && (
+              {exp.showOjtArtifacts && (
                 <div>
                   <div className="mb-5">
                     <div className="text-xs font-mono text-[var(--accent-text)] uppercase tracking-wider font-semibold mb-1 px-2.5 py-0.5 rounded-md bg-[var(--accent-bg)] border border-[var(--accent-border)] w-fit">

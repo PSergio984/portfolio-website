@@ -67,7 +67,7 @@ Short term: finish my BS Information Technology degree (2026, consistent Dean's 
 - **Accomplished** graduation with verified distinction from the Backend AI Engineering and AI Fluency Internship Programs (Certificate IDs: FR-D11-28D6B-6AC8A, FR-D11-8C634-C586C, Sept 2026).
 - **Accomplished** decoupled FastAPI AI microservice deployment, **by** architecting hybrid BM25 + dense vector retrieval with Reciprocal Rank Fusion (RRF k=60) and bounded 3-step agentic workflows gated by cosine similarity thresholds (`<0.50`) and inline numbered citations.
 - **Accomplished** ~65% reduction in time-to-first-token (TTFT) and real-time observability across production deployments, **by** implementing asynchronous Server-Sent Events (SSE) streaming APIs, Prometheus `/metrics` latency histograms, and Grafana telemetry dashboards.
-- **Accomplished** verified retrieval groundedness and regression stability, **as measured by** 78 pytest integration tests, a 27-case golden evaluation suite, and a 90% LLM-as-judge relevance score.
+- **Accomplished** resilient full-stack streaming chat delivery, **by** building automated LLM-as-judge evaluation harnesses and synthetic edge-case regression suites to enforce out-of-domain refusal stability.
 
 ## Skills & Tools
 
