@@ -44,7 +44,7 @@ _Full-Stack AI Engineer Intern_ | Jul 2026 - Sep 2026
 **PLV eLib - Academic Library AI Sidecar** | _FastAPI, Laravel, PostgreSQL, SQLite FTS5, Prometheus, Grafana_
 
 - Built a decoupled dual-engine topology pairing a Laravel 11 monolith with a FastAPI AI sidecar, lifting Top-1 retrieval accuracy from **81.8% to 86.4%** via SQLite FTS5 (BM25) and dense vectors fused with RRF (k=60).
-- Implemented deterministic out-of-domain refusals (**100% negative query pass rate**, **90% LLM-as-judge relevance**) verified across **78 pytest + 27 golden-set** benchmarks alongside a 6-chart Dockerized Grafana telemetry dashboard.
+- Implemented deterministic out-of-domain refusals (**100% negative query pass rate**, **90% LLM-as-judge relevance**) verified across **78 pytest tests** and a **27-case golden-set evaluation** alongside a 6-chart Dockerized Grafana telemetry dashboard.
 
 **AGOS - AI-Guided Overflow Surveillance** | _FastAPI, React, YOLOv8, Groq, Docker, Raspberry Pi_
 
