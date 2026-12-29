@@ -799,6 +799,18 @@ export const credentialsData: Credential[] = [
     imageUrl: '/assets/seminars/fullstack.webp',
   },
   {
+    id: 'blackstride-reverse-engineering-fundamentals',
+    title: 'Reverse Engineering Fundamentals — BlackStride Cyber Webinar',
+    institution: 'BlackStride Cyber',
+    date: 'December 16, 2026',
+    timestamp: '[DEC 2026]',
+    award: 'CERTIFICATE OF ATTENDANCE',
+    category: 'seminars',
+    topic: 'security',
+    iconType: 'security',
+    profileUrl: 'https://credsverse.com/credentials/78f2a248-2ef3-44b6-9c18-126d0ab56c11',
+  },
+  {
     id: 'blackstride-network-fundamentals',
     title: 'Network Fundamentals — BlackStride Cyber Webinar',
     institution: 'BlackStride Cyber',
