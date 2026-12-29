@@ -86,6 +86,8 @@ describe('Credentials Component', () => {
     expect(screen.getByText('UPGRADE YOUR U: AI Skills Workshop')).toBeInTheDocument();
     expect(screen.getByText('KNOW YOUR U: Inside the Workplace')).toBeInTheDocument();
     expect(screen.getByText('12th Youth 4 Leadership Summit (Y4LS 2026)')).toBeInTheDocument();
+    expect(screen.getByText('Unity Junior Programmer')).toBeInTheDocument();
+    expect(screen.getByText('Unity Essentials Pathway')).toBeInTheDocument();
     expect(screen.getByText('Developing LLM Applications with LangChain')).toBeInTheDocument();
     expect(screen.getByText('Building AI Applications with Pinecone')).toBeInTheDocument();
     expect(screen.getByText('Claude Code 101')).toBeInTheDocument();
