@@ -69,6 +69,20 @@ describe('Credentials Component', () => {
     expect(screen.getAllByText('DataCamp').length).toBeGreaterThanOrEqual(1);
     expect(screen.getAllByText('Anthropic').length).toBeGreaterThanOrEqual(1);
     expect(screen.getByText('Associate AI Engineer for Developers')).toBeInTheDocument();
+    expect(screen.getByText('AI Engineer for Developers Associate')).toBeInTheDocument();
+    expect(screen.getByText('Introduction to Linux (LFS101)')).toBeInTheDocument();
+    expect(screen.getByText('Stock Markets Analytics Zoomcamp 2026')).toBeInTheDocument();
+    expect(
+      screen.getByText('Certificate of Completion — Software Developer Intern (300 Hours OJT)'),
+    ).toBeInTheDocument();
+    expect(screen.getByText('AI Dev Tools Zoomcamp 2026')).toBeInTheDocument();
+    expect(screen.getByText('AWS Bootcamp — Student Builder Group')).toBeInTheDocument();
+    expect(screen.getByText('AppBuildersPH Hackathon 2026 — Team Datus')).toBeInTheDocument();
+    expect(screen.getByText('HackForGov 2026 NCR Qualifying Round')).toBeInTheDocument();
+    expect(screen.getByText('SecLeaf Q4 Operations CTF — Team D4TU$')).toBeInTheDocument();
+    expect(screen.getByText('UPGRADE YOUR U: AI Skills Workshop')).toBeInTheDocument();
+    expect(screen.getByText('KNOW YOUR U: Inside the Workplace')).toBeInTheDocument();
+    expect(screen.getByText('12th Youth 4 Leadership Summit (Y4LS 2026)')).toBeInTheDocument();
     expect(screen.getByText('Developing LLM Applications with LangChain')).toBeInTheDocument();
     expect(screen.getByText('Building AI Applications with Pinecone')).toBeInTheDocument();
     expect(screen.getByText('Claude Code 101')).toBeInTheDocument();
@@ -88,9 +102,10 @@ describe('Credentials Component', () => {
     expect(screen.queryByRole('button', { name: /show less/i })).not.toBeInTheDocument();
   });
 
-  it('hides both Show More and Show Less buttons for categories with fewer than or equal to 6 items', () => {
-    // Seminars category has 3 items (<= 6)
+  it('hides both Show More and Show Less buttons for filtered sets with fewer than or equal to 6 items', () => {
+    // Seminars + Academic & Honors has 3 items (<= 6)
     fireEvent.click(screen.getByText('Seminars'));
+    fireEvent.click(screen.getByRole('button', { name: /academic & honors/i }));
 
     expect(screen.queryByRole('button', { name: /show \d+ more/i })).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /show less/i })).not.toBeInTheDocument();
@@ -122,8 +137,8 @@ describe('Credentials Component', () => {
   });
 
   it('disables topic filter button when a category has 0 items for that topic', () => {
-    // Seminars category has 0 AI items
-    fireEvent.click(screen.getByRole('button', { name: /^seminars/i }));
+    // Honors & Awards category has 0 AI items
+    fireEvent.click(screen.getByRole('button', { name: /^honors & awards/i }));
     const aiTopicBtn = screen.getByRole('button', { name: /ai & machine learning/i });
     expect(aiTopicBtn).toBeDisabled();
   });
@@ -138,19 +153,19 @@ describe('Credentials Component', () => {
   });
 
   it('displays empty state and restores credentials when clicking Reset Topic Filter', () => {
-    // Select AI first, then switch to Seminars which has 0 AI items
+    // Select AI first, then switch to Honors & Awards which has 0 AI items
     fireEvent.click(screen.getByRole('button', { name: /ai & machine learning/i }));
-    fireEvent.click(screen.getByRole('button', { name: /^seminars/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^honors & awards/i }));
 
     expect(
-      screen.getByText(/no credentials found for this topic under seminars/i),
+      screen.getByText(/no credentials found for this topic under honors & awards/i),
     ).toBeInTheDocument();
     const resetBtn = screen.getByRole('button', { name: /reset topic filter/i });
     expect(resetBtn).toBeInTheDocument();
 
-    // Clicking reset should revert topic filter to all and show seminar items
+    // Clicking reset should revert topic filter to all and show honors & awards items
     fireEvent.click(resetBtn);
-    expect(screen.getByText('AWS Community Day Philippines 2026')).toBeInTheDocument();
+    expect(screen.getByText('Capture The Flag (CTF)')).toBeInTheDocument();
     expect(screen.queryByText(/no credentials found for this topic/i)).not.toBeInTheDocument();
   });
 
