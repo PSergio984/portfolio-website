@@ -30,7 +30,7 @@ const experienceData: ExperienceEntry[] = [
   {
     company: 'Mashup Garage',
     role: 'Software Engineering Intern',
-    timestamp: '[OCT – NOV 2026]',
+    timestamp: '[OCT 20 – DEC 18, 2026]',
     location: 'Remote',
     department: 'Software Engineering',
     skillsDeveloped: [
@@ -42,7 +42,7 @@ const experienceData: ExperienceEntry[] = [
       'Production Audits',
     ],
     summary:
-      'Completed software engineering internship across three full-stack TypeScript production platforms — spanning idempotent Stripe billing recovery, PostgreSQL concurrency controls, storage migrations, and automated E2E QA.',
+      'Completed 300 hours of On-The-Job Training across three full-stack TypeScript production platforms — spanning idempotent Stripe billing recovery, PostgreSQL concurrency controls, storage migrations, and automated E2E QA.',
     tags: [
       'TypeScript',
       'React',
