@@ -2,7 +2,7 @@
 
 FastAPI service powering the portfolio chatbot. Deploys to FastAPI Cloud (Hobby, free).
 
-## Local development
+## Local development (from this `agent/` directory)
 
 ```powershell
 uv sync --locked                # Python 3.13 + exact versions from uv.lock
@@ -37,9 +37,9 @@ fastapi cloud env set TELEGRAM_CHAT_ID <chat_id>
 
 ## Runtime settings
 
-| Name | Meaning |
-| --- | --- |
-| `ENVIRONMENT` | Deployment stage. `production` (or `prod`) makes `ALLOWED_ORIGINS` mandatory. |
+| Name              | Meaning                                                                                                                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ENVIRONMENT`     | Deployment stage. `production` (or `prod`) makes `ALLOWED_ORIGINS` mandatory.                                                                                     |
 | `ALLOWED_ORIGINS` | Comma-separated browser origins allowed by CORS. If missing or blank, the app refuses to start in production and otherwise allows only the local Vite dev server. |
 
 Then point the frontend at the app: Vercel env `VITE_CHAT_API_URL = https://<app>.fastapicloud.dev`.
