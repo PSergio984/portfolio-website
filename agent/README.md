@@ -2,14 +2,17 @@
 
 FastAPI service powering the portfolio chatbot. Deploys to FastAPI Cloud (Hobby, free).
 
-## Local development
+## Local development (from this `agent/` directory)
 
 ```powershell
-python -m venv .venv
-.venv\Scripts\pip install -e . pytest
-.venv\Scripts\python -m pytest tests -q     # from repo root
-uv run fastapi dev                          # or: .venv\Scripts\fastapi dev
+uv sync --locked                # Python 3.13 + exact versions from uv.lock
+uv run pytest tests -q
+uv run fastapi dev
 ```
+
+Python is pinned in `.python-version` and `pyproject.toml`; package versions in `uv.lock`.
+CI installs from the lockfile and FastAPI Cloud reads all three from this directory. To
+upgrade a package, run `uv lock --upgrade-package <name>` and commit `uv.lock`.
 
 ## Deploy (from this `agent/` directory)
 
@@ -31,5 +34,12 @@ fastapi cloud env set GROQ_API_KEY <key>                 # optional fallback
 fastapi cloud env set TELEGRAM_BOT_TOKEN <token>         # optional conversation push
 fastapi cloud env set TELEGRAM_CHAT_ID <chat_id>
 ```
+
+## Runtime settings
+
+| Name              | Meaning                                                                                                                                                           |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `ENVIRONMENT`     | Deployment stage. `production` (or `prod`) makes `ALLOWED_ORIGINS` mandatory.                                                                                     |
+| `ALLOWED_ORIGINS` | Comma-separated browser origins allowed by CORS. If missing or blank, the app refuses to start in production and otherwise allows only the local Vite dev server. |
 
 Then point the frontend at the app: Vercel env `VITE_CHAT_API_URL = https://<app>.fastapicloud.dev`.
