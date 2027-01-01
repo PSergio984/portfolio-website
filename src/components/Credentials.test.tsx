@@ -99,6 +99,12 @@ describe('Credentials Component', () => {
     expect(screen.getByText('Claude Code 101')).toBeInTheDocument();
     expect(screen.getByText('Learn Logging and Observability in Go')).toBeInTheDocument();
     expect(screen.getByText('GCI 2026 Data Science Cohort')).toBeInTheDocument();
+    expect(screen.getByText('ASEAN StarQuest Capture-the-Flag (CTF)')).toBeInTheDocument();
+    expect(
+      screen.getByText('Google Cloud Gen AI Academy APAC 2026 – Cohort 3 Ideathon'),
+    ).toBeInTheDocument();
+    expect(screen.getByText('Supervised Learning with scikit-learn')).toBeInTheDocument();
+    expect(screen.getByText('Claude on Google Cloud')).toBeInTheDocument();
     expect(screen.getByText('AWS Community Day Philippines 2026')).toBeInTheDocument();
   }, 15000);
 
