@@ -79,11 +79,15 @@ describe('Credentials Component', () => {
       screen.getByText('Certificate of Completion — Full-Stack Developer Intern (486 Hours OJT)'),
     ).toBeInTheDocument();
     expect(screen.getByText('AI Dev Tools Zoomcamp 2026')).toBeInTheDocument();
-    expect(screen.getByText('AWS Bootcamp — Student Builder Group')).toBeInTheDocument();
-    expect(screen.getByText('AppBuildersPH Hackathon 2026 — Team Datus')).toBeInTheDocument();
+    expect(
+      screen.getByText('AWS Student Builder Group at FUTO — Outstanding Achievement'),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText('AppBuildersPH Hackathon 2026 — Solo Builder (Datus)'),
+    ).toBeInTheDocument();
     expect(screen.getByText('HackForGov 2026 NCR Qualifying Round')).toBeInTheDocument();
     expect(
-      screen.getByText('0xV01D — The Final Exploit 2026 Qualifiers (Team D4TUS)'),
+      screen.getByText('The Final Exploit 2026 Qualifiers (Team D4TUS)'),
     ).toBeInTheDocument();
     expect(screen.getByText('SecLeaf Q4 Operations CTF — Team D4TU$')).toBeInTheDocument();
     expect(screen.getByText('UPGRADE YOUR U: AI Skills Workshop')).toBeInTheDocument();
@@ -99,7 +103,9 @@ describe('Credentials Component', () => {
     expect(screen.getByText('Claude Code 101')).toBeInTheDocument();
     expect(screen.getByText('Learn Logging and Observability in Go')).toBeInTheDocument();
     expect(screen.getByText('GCI 2026 Data Science Cohort')).toBeInTheDocument();
-    expect(screen.getByText('ASEAN StarQuest Capture-the-Flag (CTF)')).toBeInTheDocument();
+    expect(
+      screen.getByText('ASEAN StarQuest Capture-the-Flag (CTF) — Bronze Award'),
+    ).toBeInTheDocument();
     expect(
       screen.getByText('Google Cloud Gen AI Academy APAC 2026 – Cohort 3 Ideathon'),
     ).toBeInTheDocument();

@@ -18,7 +18,7 @@ export const credentialsData: Credential[] = [
   // AWARDS & HONORS
   {
     id: 'asean-starquest-ctf-2026',
-    title: 'ASEAN StarQuest Capture-the-Flag (CTF)',
+    title: 'ASEAN StarQuest Capture-the-Flag (CTF) — Bronze Award',
     institution: 'National Cyber Security Agency (NCSA) Thailand — AJCCBC / JICA',
     date: 'December 19, 2026',
     timestamp: '[DEC 2026]',
@@ -680,7 +680,8 @@ export const credentialsData: Credential[] = [
     institution: 'DataTalks.Club',
     date: 'December 23, 2026',
     timestamp: '[DEC 2026]',
-    award: 'GRADUATION CERTIFICATE (#254493 — Instructor: Ivan Brigida)',
+    award:
+      'GRADUATION CERTIFICATE (254493e98a367abbe30135facc03fc4722a38365 — Instructor: Ivan Brigida)',
     category: 'programs',
     topic: 'ai',
     iconType: 'security',
@@ -727,7 +728,7 @@ export const credentialsData: Credential[] = [
   },
   {
     id: 'aws-bootcamp-futo-2026',
-    title: 'AWS Bootcamp — Student Builder Group',
+    title: 'AWS Student Builder Group at FUTO — Outstanding Achievement',
     institution: 'AWS Cloud Club FUTO',
     date: 'October 20, 2026',
     timestamp: '[OCT 2026]',
@@ -739,7 +740,7 @@ export const credentialsData: Credential[] = [
   },
   {
     id: 'appbuilders-ph-2026',
-    title: 'AppBuildersPH Hackathon 2026 — Team Datus',
+    title: 'AppBuildersPH Hackathon 2026 — Solo Builder (Datus)',
     institution: 'App Builders PH',
     date: 'October 9–10, 2026',
     timestamp: '[OCT 2026]',
@@ -751,7 +752,7 @@ export const credentialsData: Credential[] = [
   },
   {
     id: '0xvoid-final-exploit-2026',
-    title: '0xV01D — The Final Exploit 2026 Qualifiers (Team D4TUS)',
+    title: 'The Final Exploit 2026 Qualifiers (Team D4TUS)',
     institution: '0xV01D Cybersecurity Competition',
     date: 'December 31, 2026',
     timestamp: '[DEC 2026]',
