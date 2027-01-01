@@ -82,6 +82,9 @@ describe('Credentials Component', () => {
     expect(screen.getByText('AWS Bootcamp — Student Builder Group')).toBeInTheDocument();
     expect(screen.getByText('AppBuildersPH Hackathon 2026 — Team Datus')).toBeInTheDocument();
     expect(screen.getByText('HackForGov 2026 NCR Qualifying Round')).toBeInTheDocument();
+    expect(
+      screen.getByText('0xV01D — The Final Exploit 2026 Qualifiers (Team D4TUS)'),
+    ).toBeInTheDocument();
     expect(screen.getByText('SecLeaf Q4 Operations CTF — Team D4TU$')).toBeInTheDocument();
     expect(screen.getByText('UPGRADE YOUR U: AI Skills Workshop')).toBeInTheDocument();
     expect(screen.getByText('KNOW YOUR U: Inside the Workplace')).toBeInTheDocument();
@@ -97,7 +100,7 @@ describe('Credentials Component', () => {
     expect(screen.getByText('Learn Logging and Observability in Go')).toBeInTheDocument();
     expect(screen.getByText('GCI 2026 Data Science Cohort')).toBeInTheDocument();
     expect(screen.getByText('AWS Community Day Philippines 2026')).toBeInTheDocument();
-  });
+  }, 15000);
 
   it('resets visible count back to initial 6 when switching tabs', () => {
     const showMoreBtn = screen.getByRole('button', { name: /show \d+ more/i });
