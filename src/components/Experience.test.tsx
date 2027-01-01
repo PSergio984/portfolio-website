@@ -19,7 +19,7 @@ describe('Experience', () => {
     expect(headings[2]).toHaveTextContent('Full-Stack AI Engineer Intern');
 
     expect(screen.getByText('Mashup Garage')).toBeInTheDocument();
-    expect(screen.getByText('[OCT – NOV 2026]')).toBeInTheDocument();
+    expect(screen.getByText('[OCT 20 – DEC 18, 2026]')).toBeInTheDocument();
 
     expect(screen.getByText('Nexvision Innovations Inc.')).toBeInTheDocument();
     expect(screen.getByText('FlyRank AI')).toBeInTheDocument();
